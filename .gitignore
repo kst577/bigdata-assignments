@@ -1,0 +1,6 @@
+# Generated / local artifacts
+*.db
+*.html
+__pycache__/
+*.pyc
+.DS_Store
